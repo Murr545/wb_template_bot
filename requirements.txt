@@ -1,0 +1,12 @@
+aiogram==3.20.0.post0
+pydantic==2.11.7
+pydantic-settings==2.10.1
+sqlalchemy==2.0.41
+asyncpg==0.30.0
+aio-pika==9.5.5
+pillow==11.2.1
+
+aiogram_album~=0.0.4b0
+fonttools~=4.58.4
+emoji~=2.14.1
+aiohttp~=3.11.18
